@@ -4,7 +4,7 @@ This subsystem describes the overall geometry for all connector types as well as
 
 Subsystem range range: 50-99
 
-#### [Class Diagram](https://github.com/modelint/Flatland3/blob/main/documentation/models/pdfs/connector_subsystem_class_diagram.pdf)
+#### [Class Diagram](https://github.com/modelint/flatland/blob/main/src/flatland/documentation/models/pdfs/connector_subsystem_class_diagram.pdf)
 
 ##### Class descriptions
 
