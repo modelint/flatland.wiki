@@ -4,7 +4,7 @@ This subsystem describes the anatomy of a Tree Connector which connects from a p
 
 Subsystem range range: 150-199
 
-#### [Class Diagram](https://github.com/modelint/Flatland3/blob/main/documentation/models/pdfs/tree_connector_subsystem_class_diagram.pdf)
+#### [Class Diagram](https://github.com/modelint/flatland/blob/main/src/flatland/documentation/models/pdfs/tree_connector_subsystem_class_diagram.pdf)
 
 ##### Class descriptions
 + [[Anchored Tree Stem]]
