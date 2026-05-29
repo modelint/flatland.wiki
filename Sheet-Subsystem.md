@@ -4,7 +4,7 @@ This subsystem considers the placement of graphics, title blocks and text fields
 
 Subsystem range: 300-325
 
-#### [Class Diagram](https://github.com/modelint/Flatland3/blob/main/documentation/models/pdfs/sheet_subsystem_class_diagram.pdf)
+#### [Class Diagram](https://github.com/modelint/Flatland/blob/main/documentation/models/pdfs/sheet_subsystem_class_diagram.pdf)
 
 ##### Class descriptions
 
