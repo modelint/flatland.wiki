@@ -4,7 +4,7 @@ This subsystem considers the Canvas and Diagram as a whole, the grid system for 
 
 Subsystem range: 1-49
 
-#### [Class Diagram](https://github.com/modelint/Flatland3/blob/main/documentation/models/pdfs/node_subsystem_class_diagram.pdf)
+#### [Class Diagram](https://github.com/modelint/flatland/blob/main/src/flatland/documentation/models/pdfs/node_subsystem_class_diagram.pdf)
 
 ##### Class descriptions
 
