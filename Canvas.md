@@ -12,7 +12,7 @@ The margin can be set to zero all the way around if desired.
 
 A unique numeric value.
 
-**Type:** Canvas ID, based on Nominal
+**Type:** Canvas ID -> Nominal
 
 #### Orientation
 
